@@ -1,2 +1,2 @@
-import"./assets/modulepreload-polyfill-B5Qt9EMX.js";/* empty css                      */const s=document.querySelector(".massage-form");s.addEventListener("submit",m);function m(e){e.preventDefault();const t=e.target.elements.email.value,o=e.target.elements.message.value;console.log(t),console.log(o)}
+import"./assets/modulepreload-polyfill-B5Qt9EMX.js";/* empty css                      */const t=document.querySelector(".massage-form");t.addEventListener("submit",l);function l(e){e.preventDefault();const s=e.target.elements.email.value,a=e.target.elements.message.value;console.log(s),console.log(a);const o={email:userEmailmail,massage:userMassage};console.log(o)}
 //# sourceMappingURL=2-form.js.map

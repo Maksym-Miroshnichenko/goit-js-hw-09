@@ -1,3 +1,6 @@
+import SimpleLightbox from "simplelightbox";
+import "simplelightbox/dist/simple-lightbox.min.css";
+
 const images = [
  {
 preview:
@@ -64,28 +67,17 @@ description: 'Lighthouse Coast Sea',
 },
 ];
 
-
-
-
-const gallery = document.querySelector(".gallery")
-
+const gallery = document.querySelector(".gallery");
 gallery.innerHTML = images.map((image) => {
   return `
   <li class="gallery-item">
     <a class="gallery-link" href="${image.original}">
-      <img class="gallery-image" src="${image.preview}" data-source="${image.original}" alt="${image.description}">
+      <img class="gallery-image" src="${image.preview}" alt="${image.description}">
     </a>
   </li>`;
 }).join("");
 
-gallery.addEventListener("click", (event) => {
-  if (!event.target.matches(".gallery-image")) {return;}
-
-  event.preventDefault();
-  const dataSource = event.target.dataset.source;
-  
-  const modal = basicLightbox.create(`
-    <img src="${dataSource}">
-  `);
-  modal.show();
+const lightbox = new SimpleLightbox('.gallery a', {
+  captionsData: 'alt',
+  captionDelay: 250,
 });

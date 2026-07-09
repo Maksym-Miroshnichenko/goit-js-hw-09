@@ -4,13 +4,20 @@ form.addEventListener("submit", handlerSubmit)
 function handlerSubmit(event){
 event.preventDefault()
 
-  const email = event.target.elements.email.value;
-  const message = event.target.elements.message.value;
+  const userEmail = event.target.elements.email.value;
+  const userMessage = event.target.elements.message.value;
 
-  console.log(email);
-  console.log(message);
+  
 
-  if (email === "" || message === ""){
-    
+  // if (email === "" || message === ""){
+  //   alert("all form fields must be filled in")
+  // }else{
+    console.log(userEmail);
+    console.log(userMessage);
+    const user = {
+      email: userEmailmail,
+      massage: userMassage
+    }
+    console.log(user);
   }
-}
+// }

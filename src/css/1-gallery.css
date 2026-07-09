@@ -1,0 +1,28 @@
+body {
+  margin: 0;
+  padding: 0;
+}
+
+.gallery {
+  list-style: none;
+  margin: 24px auto;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(3, 360px);
+  gap: 24px;
+  width: fit-content;
+}
+
+/* .gallery-link{
+  pointer-events: none;
+} */
+
+.gallery-item {
+  margin: 0;
+  padding: 0;
+}
+
+.gallery-image {
+  width: 360px;
+  height: 200px;
+}

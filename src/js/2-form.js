@@ -3,7 +3,7 @@ const formData = {
   message: "",
 }
 
-const form = document.querySelector(".massage-form")
+const form = document.querySelector(".feedback-form")
 form.addEventListener("submit", handlerSubmit)
 form.addEventListener("input", handlerInput);
 
